@@ -62,7 +62,7 @@ En los procesos de tratamiento de aguas residuales, los tanques de tratamiento p
 ---
 
 ## 📸 Fotografía del Equipo  
-<img src="images/grupal.jpeg" width="600">
+<img src="images/grupal.jpg" width="600">
 
 ---
 
